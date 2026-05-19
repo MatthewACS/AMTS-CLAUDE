@@ -56,8 +56,8 @@ backend/.env
 *.swo
 *~
 
-# Frontend node modules
-frontend/node_modules/
+# Frontend (separate repository)
+frontend/
 
 # Build files
 *.o
