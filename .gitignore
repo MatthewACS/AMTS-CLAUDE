@@ -1,0 +1,41 @@
+# Dependencies
+backend/go.sum
+
+# Environment variables
+backend/.env
+
+# Logs
+backend/*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build files
+*.o
+*.out
+*.exe
+dist/
+build/
+
+# Test files
+*.test
+*.prof
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Claude configuration
+.claude/
+
+# Frontend files (if not a submodule)
+# frontend/
